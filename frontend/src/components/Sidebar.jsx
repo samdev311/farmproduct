@@ -214,7 +214,7 @@ const Sidebar = ({ activeTab, setActiveTab }) => {
             transform: translateX(-100%);
             transition: var(--transition);
           }
-          .coop-sidebar.open {
+          .open .coop-sidebar {
             transform: translateX(0);
           }
         }
